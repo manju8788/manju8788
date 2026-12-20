@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Manju! 👋
 
-<!--
-**manju8788/manju8788** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 I'm a B.Tech student.
 
-Here are some ideas to get you started:
+💻 I'm learning Python programming.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔐 Interested in Cybersecurity and Software Development.
+
+🌱 Currently learning:
+- Python
+- Git and GitHub
+- Data Structures and Algorithms
+- Cybersecurity fundamentals
+
+🚀 My goal is to become a skilled Software Developer and Cybersecurity Professional.
+
+## Technologies I'm Learning
+- Python
+- Git
+- GitHub
+- SQL
+
+## Connect with Me
+- GitHub: [@manju8788](https://github.com/manju8788)
